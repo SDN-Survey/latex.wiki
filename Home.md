@@ -1,6 +1,6 @@
 # Welcome to the SDN Survey wiki!
+Link to latest [pdf version](http://arxiv.org/pdf/1406.0440) at [http://arxiv.org/abs/1406.0440](http://arxiv.org/abs/1406.0440)
 ![SDN Survey Big Picture](https://dl.dropboxusercontent.com/u/15183439/figures/SDN-Survey/Slide5.PNG)
-Link to latest pdf version: http://arxiv.org/pdf/1406.0440.pdf at arxiv.org
 
 We are looking for a community-based approach to keep the SDN accurate and up to date!
 
