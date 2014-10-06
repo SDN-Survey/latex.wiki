@@ -13,7 +13,7 @@ Pleaase send your contributions via [github issues](https://github.com/SDN-Surve
 * II State of Quo in Networking 
 * III What is Software-Defined Networking? 
 * III-A Terminology 
-* III-B Alternative andBroadening SDN Definitions 
+* III-B Alternative and Broadening Definitions 
 * III-C Standardization Activities 
 * III-D History of Software-Defined Networking 
 * IV Software-Defined Networks: Bottom-up 
