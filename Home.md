@@ -47,6 +47,6 @@ Pleaase send your contributions via [github issues](https://github.com/SDN-Surve
 The authors would like to thank the anonymous reviewers and a number of fellows that have contributed to this work. 
 Jennifer Rexford for her feedback on an early version of this work and encouragement to get it finished. 
 Srini Seetharaman for reviewing the draft and providing inputs to alternative SDN views. David Meyer for his thoughts on organizational challenges. 
-\coloredtext{Thomas Nadeau for his inputs on OpenDaylight. 
+Thomas Nadeau for his inputs on OpenDaylight. 
 Luis Miguel Contreras Murillo for his contributions to SDN standardization. 
 In addition, we would like also to acknowledge the several contributions from the community, namely from Aurel A. Lazar, Carmelo Cascone, Gyanesh Patra, Haleplidis Evangelos, Javier Ancieta, Joe Stringer, Kostas Pentikousis, Luciano de Paula, Marco Canini, Philip Wette, Ramon Fontes, Raphael Rosa, Regivaldo Costa, Ricardo de Freitas Gesuatto, Wolfgang John.
