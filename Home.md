@@ -3,9 +3,14 @@
 
 Link to latest [pdf version](http://arxiv.org/pdf/1406.0440) at [http://arxiv.org/abs/1406.0440](http://arxiv.org/abs/1406.0440). **v2 updated in October 2014!**
 
+Please, cite as follows:
+
+* Kreutz, D.; Ramos, F.M.V.; Esteves Verissimo, P.; Esteve Rothenberg, C.; Azodolmolky, S.; Uhlig, S., "Software-Defined Networking: A Comprehensive Survey," Proceedings of the IEEE , vol.103, no.1, pp.14,76, Jan. 2015. 
+doi: 10.1109/JPROC.2014.2371999 [bib](http://www.bibsonomy.org/bib/bibtex/24005dcd18fcf66e650ecd5bf8b90b8ea/chesteve)
+
 We are looking for a community-based approach to keep the SDN accurate and up to date!
 
-Pleaase send your contributions via [github issues](https://github.com/SDN-Survey/latex/issues) and [pull requests](https://github.com/SDN-Survey/latex/pulls).
+We welcome your contributions via [github issues](https://github.com/SDN-Survey/latex/issues) and [pull requests](https://github.com/SDN-Survey/latex/pulls).
 
 ### **Table of Contents**
 
